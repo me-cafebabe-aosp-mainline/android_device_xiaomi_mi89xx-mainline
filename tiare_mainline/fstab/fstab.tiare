@@ -38,6 +38,3 @@ system /system erofs ro first_stage_mount,logical
 # Vendor
 vendor /vendor ext4 noatime,ro first_stage_mount,logical
 vendor /vendor erofs ro first_stage_mount,logical
-
-# ZRAM
-/dev/block/zram0 none swap defaults zramsize=50%

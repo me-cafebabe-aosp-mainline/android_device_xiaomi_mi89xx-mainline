@@ -31,6 +31,3 @@
 # Userdata
 /dev/block/by-name/userdata /data ext4 nodev,noatime,nosuid,discard latemount,check,quota,formattable
 /dev/block/by-name/userdata /data f2fs nodev,noatime,nosuid,discard,reserve_root=32768 latemount,check,quota,formattable
-
-# ZRAM
-/dev/block/zram0 none swap defaults zramsize=50%
