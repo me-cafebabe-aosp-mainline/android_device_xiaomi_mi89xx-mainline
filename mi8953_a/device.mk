@@ -90,7 +90,7 @@ DEVICE_PACKAGE_OVERLAYS += \
     $(TARGET_DEVICE_PATH)/overlays/overlay
 
 # Radio
-TARGET_RADIO_HAL := mm-radio
+TARGET_RADIO_HAL ?= mm-radio
 
 # SoC
 TARGET_QCOM_SOC_FAMILY := msm8953

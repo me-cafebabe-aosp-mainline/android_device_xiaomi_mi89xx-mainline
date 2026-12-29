@@ -63,7 +63,7 @@ PRODUCT_PACKAGES += \
     AodDefaultOnOverlay
 
 # Radio
-TARGET_RADIO_HAL := mm-radio
+TARGET_RADIO_HAL ?= mm-radio
 
 # SoC
 TARGET_QCOM_SOC_FAMILY := msm8937
